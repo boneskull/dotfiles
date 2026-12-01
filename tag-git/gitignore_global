@@ -99,3 +99,4 @@ coverage/
 
 .claude-skills
 CLAUDE.local.*
+.worktrees
