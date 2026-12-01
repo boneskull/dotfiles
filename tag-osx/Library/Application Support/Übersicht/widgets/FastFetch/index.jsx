@@ -59,7 +59,7 @@ function applyTronStyles(html, colorStyles) {
       }
     }
 
-    styles.push('font-size: 1.2em')
+    styles.push('font-size: 1.1em')
 
     if (styles.length > 0) {
       return `<span style="${styles.join(" ")}">`;
