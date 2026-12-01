@@ -1,1 +1,180 @@
-/Users/boneskull/.dotfiles/config/bat/themes/retro-synth-matrix.tmTheme
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Retro Synth Matrix theme for bat.
+  Palette matches the btop, vivid, and iTerm2 variants of this theme:
+  matrix green, hot magenta, electric cyan, gold, and orange on black.
+-->
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Retro Synth Matrix</string>
+	<key>author</key>
+	<string>boneskull</string>
+	<key>semanticClass</key>
+	<string>theme.dark.retro-synth-matrix</string>
+	<key>colorSpaceName</key>
+	<string>sRGB</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>background</key>
+				<string>#000000</string>
+				<key>foreground</key>
+				<string>#00FF41</string>
+				<key>caret</key>
+				<string>#FF00FF</string>
+				<key>invisibles</key>
+				<string>#333333</string>
+				<key>lineHighlight</key>
+				<string>#1A1A1A</string>
+				<key>selection</key>
+				<string>#003300</string>
+				<key>gutter</key>
+				<string>#000000</string>
+				<key>gutterForeground</key>
+				<string>#808080</string>
+				<key>findHighlight</key>
+				<string>#FFCC00</string>
+				<key>findHighlightForeground</key>
+				<string>#000000</string>
+				<key>activeGuide</key>
+				<string>#FF33CC</string>
+				<key>guide</key>
+				<string>#333333</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Comment</string>
+			<key>scope</key>
+			<string>comment, punctuation.definition.comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#808080</string>
+				<key>fontStyle</key>
+				<string>italic</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>String</string>
+			<key>scope</key>
+			<string>string, string.quoted, punctuation.definition.string</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#FFCC00</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Number and constant</string>
+			<key>scope</key>
+			<string>constant.numeric, constant.language, constant.character, constant.other</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#FF9933</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Keyword and storage</string>
+			<key>scope</key>
+			<string>keyword, storage, storage.type, storage.modifier, keyword.control</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#FF00FF</string>
+				<key>fontStyle</key>
+				<string>bold</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Operator and punctuation</string>
+			<key>scope</key>
+			<string>keyword.operator, punctuation, meta.brace, punctuation.separator</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#33FF66</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Function and entity name</string>
+			<key>scope</key>
+			<string>entity.name.function, support.function, meta.function-call</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#00AAFF</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Type and class</string>
+			<key>scope</key>
+			<string>entity.name.type, entity.name.class, support.type, support.class, storage.type.class</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#00FFFF</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Tag and markup</string>
+			<key>scope</key>
+			<string>entity.name.tag, entity.other.attribute-name, markup.heading, markup.bold</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#00FFFF</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Invalid</string>
+			<key>scope</key>
+			<string>invalid, invalid.illegal</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#000000</string>
+				<key>background</key>
+				<string>#FF0066</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff added</string>
+			<key>scope</key>
+			<string>markup.inserted, meta.diff.header.to-file</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#00FF41</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff deleted</string>
+			<key>scope</key>
+			<string>markup.deleted, meta.diff.header.from-file</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#FF0066</string>
+			</dict>
+		</dict>
+	</array>
+	<key>uuid</key>
+	<string>5c1e7a3d-8b2f-4e6a-9d0c-7f4b2a1e8c35</string>
+</dict>
+</plist>
