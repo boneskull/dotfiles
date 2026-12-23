@@ -158,11 +158,11 @@
 	<key>Bold Color</key>
 	<dict>
 		<key>Blue Component</key>
-		<real>0.2549019607843137</real>
+		<real>1.0</real>
 		<key>Green Component</key>
 		<real>1.0</real>
 		<key>Red Component</key>
-		<real>0.0</real>
+		<real>1.0</real>
 	</dict>
 	<key>Cursor Color</key>
 	<dict>
@@ -185,11 +185,11 @@
 	<key>Foreground Color</key>
 	<dict>
 		<key>Blue Component</key>
-		<real>0.2549019607843137</real>
+		<real>0.8</real>
 		<key>Green Component</key>
-		<real>1.0</real>
+		<real>0.8</real>
 		<key>Red Component</key>
-		<real>0.0</real>
+		<real>0.8</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
