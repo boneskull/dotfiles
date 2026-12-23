@@ -57,8 +57,9 @@ function die {
 #   - Leading dots (for hidden dirs like .worktrees)
 #   - Slashes (path separators)
 #   - Parent dir references (../)
-# Each component is transliterated to ASCII, non-alphanumeric chars replaced
-# with hyphens, leading/trailing hyphens stripped, and lowercased.
+# Each component is transliterated to ASCII, chars other than alphanumerics and
+# dots replaced with hyphens, leading/trailing hyphens and dots stripped (so a
+# component can't collapse into '..'), and lowercased.
 # Based on https://gist.github.com/oneohthree/f528c7ae1e701ad990e6
 function slugify {
   local input="$1"
@@ -79,10 +80,10 @@ function slugify {
       prefix="."
       component="${component#.}"
       if [[ -n "$component" ]]; then
-        component="$(iconv -t ascii//TRANSLIT <<< "$component" | sed -E 's/[^a-zA-Z0-9]+/-/g; s/^-+|-+$//g' | tr '[:upper:]' '[:lower:]')"
+        component="$(iconv -t ascii//TRANSLIT <<< "$component" | sed -E 's/[^a-zA-Z0-9.]+/-/g; s/^[-.]+|[-.]+$//g' | tr '[:upper:]' '[:lower:]')"
       fi
     elif [[ -n "$component" ]]; then
-      component="$(iconv -t ascii//TRANSLIT <<< "$component" | sed -E 's/[^a-zA-Z0-9]+/-/g; s/^-+|-+$//g' | tr '[:upper:]' '[:lower:]')"
+      component="$(iconv -t ascii//TRANSLIT <<< "$component" | sed -E 's/[^a-zA-Z0-9.]+/-/g; s/^[-.]+|[-.]+$//g' | tr '[:upper:]' '[:lower:]')"
     fi
 
     if [[ -n "$result" ]]; then
@@ -97,7 +98,8 @@ function slugify {
 function run_command {
   local message=$1
   shift
-  if ! gum spin --spinner dot --title "$message" -- "$@"; then
+  # without --show-error, gum swallows the command's output when run in a TTY
+  if ! gum spin --show-error --spinner dot --title "$message" -- "$@"; then
     gum log --level error "$message"
     exit 1
   fi
